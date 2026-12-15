@@ -1,0 +1,60 @@
+
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: lightyellow;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.box {
+    width: 150px;
+    height: 100px;
+    background-color: skyblue;
+    margin: 30px auto;
+    text-align: center;
+    line-height: 100px;
+    animation: move 1s 6;
+}
+
+@keyframes move {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(100px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+button {
+    padding: 12px 25px;
+    background-color: lightgreen;
+    border: none;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: orange;
+    transform: scale(1.2);
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    background-color: pink;
+    border-radius: 50%;
+    margin: 30px auto;
+    line-height: 120px;
+    transition: 0.5s;
+}
+
+.circle:hover {
+    transform: rotate(180deg);
+}
